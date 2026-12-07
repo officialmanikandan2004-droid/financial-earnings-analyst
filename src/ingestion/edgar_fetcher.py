@@ -1,7 +1,4 @@
-"""
-edgar_fetcher.py — Downloads SEC 10-K filings from EDGAR.
-Fetches CIK, finds latest filing, downloads the HTML document.
-"""
+
 import httpx
 import json
 import time
