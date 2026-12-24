@@ -26,15 +26,27 @@ def _period(q):
     if m: return f"FY-{m.group(1)}"
     return None
 
+_ABBREV = [
+    (r"\b(basic|diluted)\s+eps\b", r"\1 earnings per share"),
+    (r"\beps\b", "diluted earnings per share"),
+    (r"\br\s*&\s*d\b", "research and development"),
+    (r"\bsg\s*&\s*a\b", "selling general and administrative"),
+    (r"\bs\s*&\s*m\b", "sales and marketing"),
+    (r"\bg\s*&\s*a\b", "general and administrative"),
+]
+_NOISE = {"did", "does", "do", "make", "makes", "made", "earn", "earns", "earned", "generate", "generates", "generated", "spend", "spends", "spent", "spending"}
+
 def _metric_query(query):
     q = query.lower()
+    for _pat, _rep in _ABBREV:
+        q = re.sub(_pat, _rep, q)
     q = re.sub(r"['\u2019]s\b", "", q)
     q = re.sub(r"\bfy\s?20\d{2}\b", " ", q)
     q = re.sub(r"\b20\d{2}\b", " ", q)
     q = re.sub(r"\b(fiscal|year|projected|apple|microsoft|tesla|aapl|msft|tsla|google|alphabet|amazon)\b", " ", q)
     q = re.sub(r"[^a-z0-9 ]", " ", q)
-    words = q.split()
-    edge = {"what", "was", "were", "is", "are", "the", "did", "does", "do", "in", "for", "of", "how", "much", "many", "tell", "me", "give", "show", "can", "you", "please", "find", "get", "a", "an", "its", "their", "by", "report", "reported", "s"}
+    words = [w for w in q.split() if w not in _NOISE]
+    edge = {"what", "was", "were", "is", "are", "the", "did", "does", "do", "in", "for", "of", "how", "much", "many", "tell", "me", "give", "show", "can", "you", "please", "find", "get", "a", "an", "its", "their", "by", "report", "reported", "s", "on"}
     while words and words[0] in edge:
         words.pop(0)
     while words and words[-1] in edge:
@@ -284,17 +296,12 @@ class CRAGPipeline:
         _y=re.search(r"(20\d{2})", period or query)
         _lat=LATEST_FY.get((ticker or "").upper())
         if _y and _lat and 0 <= _lat-int(_y.group(1)) <= 2:
-            direct=_direct_value(scan,sq,_lat-int(_y.group(1)))
+            direct=_direct_value(scan,sq,_lat-int(_y.group(1)),50)
         if direct is not None:
             answer_text=_format_direct(direct,query)
         else:
-            ck=_core_key(sq)
-            if not _metric_present(scan,ck):
-                answer_text="NOT FOUND"
-            else:
-                answer_text=_answer(query,chunks,period or "",ticker)
-                if not _near_metric(answer_text,scan,ck):
-                    answer_text="NOT FOUND"
+            # number lookups never fall back to the LLM: no clean table row means NOT FOUND
+            answer_text="NOT FOUND"
         return {"answer_text":answer_text,"ticker":ticker or "","fiscal_period":period or "","confidence_score":0.9,"crag_triggered":False,"chunks_used":len(chunks),"latency":round(time.time()-start,2)}
 
 if __name__=="__main__":
