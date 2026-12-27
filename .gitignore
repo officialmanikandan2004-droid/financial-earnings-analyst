@@ -6,3 +6,5 @@ __pycache__/
 scripts/patch_*.py
 scripts/fix_unit.py
 scripts/check_msft_ni.py
+
+script.zip
