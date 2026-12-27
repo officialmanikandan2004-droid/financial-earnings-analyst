@@ -86,7 +86,7 @@ def main():
         rows.append({"n": i, "ticker": t, "question": q, "truth": truth,
                      "answer": r["answer_text"], "pass": ok, "why": why})
     pct = round(100 * passed / len(QA))
-    print(f"HELD-OUT faithfulness: {pct}% ({passed}/{len(QA)})")
+    print(f"HELD-OUT numeric accuracy: {pct}% ({passed}/{len(QA)})")
     for i, why in fails:
         print(f"  #{i}: {why}")
     Path("data/benchmarks").mkdir(parents=True, exist_ok=True)

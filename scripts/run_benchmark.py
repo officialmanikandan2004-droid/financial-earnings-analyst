@@ -18,7 +18,7 @@ QA_PAIRS = [
     {"q": "What was Apple Services net sales in fiscal year 2024?",       "ticker": "AAPL", "gt": 96169,  "label": "$96.2B"},
     {"q": "What was Microsoft operating income in fiscal year 2025?",     "ticker": "MSFT", "gt": 128528, "label": "$128.5B"},
 ]
-TOL = 0.05
+TOL = 0.001
 
 def extract_nums(text):
     result = []
@@ -65,7 +65,7 @@ for i, pair in enumerate(QA_PAIRS, 1):
 
 pct = passed / len(QA_PAIRS) * 100
 cats = Counter(r["reason"] for r in results if not r["passed"])
-print(f"Faithfulness: {pct:.0f}% ({passed}/{len(QA_PAIRS)})")
+print(f"Numeric accuracy: {pct:.0f}% ({passed}/{len(QA_PAIRS)})")
 for cat, n in cats.most_common():
     print(f"  {cat}: {n}")
 Path("data/benchmarks").mkdir(parents=True, exist_ok=True)
