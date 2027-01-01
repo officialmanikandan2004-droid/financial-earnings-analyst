@@ -1,0 +1,1553 @@
+{
+  "description": "Frozen final test set. Gold answers computed from inline XBRL in the 10-K filings (AAPL FY2025, MSFT FY2025, TSLA FY2025). Never edit; changes go into final_set_v2.json with a written reason.",
+  "questions": [
+    {
+      "category": "lookup_own_wording",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 35934.0
+      },
+      "id": "Q01",
+      "question": "How much cash and cash equivalents did Apple hold at the end of fiscal 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "fiscal_year": 2025,
+          "ticker": "AAPL",
+          "value": 35934.0
+        }
+      ],
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "category": "lookup_own_wording",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 29749.0
+      },
+      "id": "Q02",
+      "question": "what was apple's income tax expense for FY2024",
+      "sources": [
+        {
+          "concept": "us-gaap:IncomeTaxExpenseBenefit",
+          "fiscal_year": 2024,
+          "ticker": "AAPL",
+          "value": 29749.0
+        }
+      ],
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "category": "lookup_own_wording",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 111482.0
+      },
+      "id": "Q03",
+      "question": "How much cash did Apple's operations generate in fiscal 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "fiscal_year": 2025,
+          "ticker": "AAPL",
+          "value": 111482.0
+        }
+      ],
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "category": "lookup_own_wording",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 308030.0
+      },
+      "id": "Q04",
+      "question": "apple total liabilities at fiscal 2024 year end?",
+      "sources": [
+        {
+          "concept": "us-gaap:Liabilities",
+          "fiscal_year": 2024,
+          "ticker": "AAPL",
+          "value": 308030.0
+        }
+      ],
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "category": "lookup_own_wording",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 118548.0
+      },
+      "id": "Q05",
+      "question": "Microsoft FY24 net cash from operating activities?",
+      "sources": [
+        {
+          "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "fiscal_year": 2024,
+          "ticker": "MSFT",
+          "value": 118548.0
+        }
+      ],
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "category": "lookup_own_wording",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 619003.0
+      },
+      "id": "Q06",
+      "question": "How big were Microsoft's total assets at June 30, 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:Assets",
+          "fiscal_year": 2025,
+          "ticker": "MSFT",
+          "value": 619003.0
+        }
+      ],
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "category": "lookup_own_wording",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 268477.0
+      },
+      "id": "Q07",
+      "question": "What was Microsoft's total stockholders' equity in fiscal 2024?",
+      "sources": [
+        {
+          "concept": "us-gaap:StockholdersEquity",
+          "fiscal_year": 2024,
+          "ticker": "MSFT",
+          "value": 268477.0
+        }
+      ],
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "category": "lookup_own_wording",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 7076.0
+      },
+      "id": "Q08",
+      "question": "tesla operating income 2024",
+      "sources": [
+        {
+          "concept": "us-gaap:OperatingIncomeLoss",
+          "fiscal_year": 2024,
+          "ticker": "TSLA",
+          "value": 7076.0
+        }
+      ],
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "category": "lookup_own_wording",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 16139.0
+      },
+      "id": "Q09",
+      "question": "How much cash and cash equivalents did Tesla have on December 31, 2024?",
+      "sources": [
+        {
+          "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "fiscal_year": 2024,
+          "ticker": "TSLA",
+          "value": 16139.0
+        }
+      ],
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "category": "lookup_own_wording",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 17660.0
+      },
+      "id": "Q10",
+      "question": "What gross profit did Tesla report for 2023?",
+      "sources": [
+        {
+          "concept": "us-gaap:GrossProfit",
+          "fiscal_year": 2023,
+          "ticker": "TSLA",
+          "value": 17660.0
+        }
+      ],
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 132729.0
+      },
+      "id": "Q11",
+      "question": "What was Apple's income before provision for income taxes in fiscal 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+          "fiscal_year": 2025,
+          "ticker": "AAPL",
+          "value": 132729.0
+        }
+      ],
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 29915.0
+      },
+      "id": "Q12",
+      "question": "How much did Apple spend on research and development in fiscal 2023?",
+      "sources": [
+        {
+          "concept": "us-gaap:ResearchAndDevelopmentExpense",
+          "fiscal_year": 2023,
+          "ticker": "AAPL",
+          "value": 29915.0
+        }
+      ],
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 54847.0
+      },
+      "id": "Q13",
+      "question": "What were Apple's total operating expenses in fiscal 2023?",
+      "sources": [
+        {
+          "concept": "us-gaap:OperatingExpenses",
+          "fiscal_year": 2023,
+          "ticker": "AAPL",
+          "value": 54847.0
+        }
+      ],
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_per_share",
+        "value": 7.49
+      },
+      "id": "Q14",
+      "question": "What was Apple's basic earnings per share for fiscal 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:EarningsPerShareBasic",
+          "fiscal_year": 2025,
+          "ticker": "AAPL",
+          "value": 7.49
+        }
+      ],
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 73733.0
+      },
+      "id": "Q15",
+      "question": "What was Apple's total shareholders' equity at the end of fiscal 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:StockholdersEquity",
+          "fiscal_year": 2025,
+          "ticker": "AAPL",
+          "value": 73733.0
+        }
+      ],
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 29943.0
+      },
+      "id": "Q16",
+      "question": "How much cash and cash equivalents did Apple have at the end of fiscal 2024?",
+      "sources": [
+        {
+          "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "fiscal_year": 2024,
+          "ticker": "AAPL",
+          "value": 29943.0
+        }
+      ],
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 285508.0
+      },
+      "id": "Q17",
+      "question": "What were Apple's total liabilities at the end of fiscal 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:Liabilities",
+          "fiscal_year": 2025,
+          "ticker": "AAPL",
+          "value": 285508.0
+        }
+      ],
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 110543.0
+      },
+      "id": "Q18",
+      "question": "What was Apple's cash generated by operating activities in fiscal 2023?",
+      "sources": [
+        {
+          "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "fiscal_year": 2023,
+          "ticker": "AAPL",
+          "value": 110543.0
+        }
+      ],
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 89311.0
+      },
+      "id": "Q19",
+      "question": "What was Microsoft's income before income taxes in fiscal 2023?",
+      "sources": [
+        {
+          "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+          "fiscal_year": 2023,
+          "ticker": "MSFT",
+          "value": 89311.0
+        }
+      ],
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 65365.0
+      },
+      "id": "Q20",
+      "question": "What were Microsoft's total operating expenses in fiscal 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:OperatingExpenses",
+          "fiscal_year": 2025,
+          "ticker": "MSFT",
+          "value": 65365.0
+        }
+      ],
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_per_share",
+        "value": 13.7
+      },
+      "id": "Q21",
+      "question": "What was Microsoft's basic earnings per share in fiscal 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:EarningsPerShareBasic",
+          "fiscal_year": 2025,
+          "ticker": "MSFT",
+          "value": 13.7
+        }
+      ],
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 30242.0
+      },
+      "id": "Q22",
+      "question": "How much cash and cash equivalents did Microsoft have at the end of fiscal 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "fiscal_year": 2025,
+          "ticker": "MSFT",
+          "value": 30242.0
+        }
+      ],
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 275524.0
+      },
+      "id": "Q23",
+      "question": "What were Microsoft's total liabilities at the end of fiscal 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:Liabilities",
+          "fiscal_year": 2025,
+          "ticker": "MSFT",
+          "value": 275524.0
+        }
+      ],
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 136162.0
+      },
+      "id": "Q24",
+      "question": "What was Microsoft's net cash from operations in fiscal 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "fiscal_year": 2025,
+          "ticker": "MSFT",
+          "value": 136162.0
+        }
+      ],
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 343479.0
+      },
+      "id": "Q25",
+      "question": "What was Microsoft's total stockholders' equity at the end of fiscal 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:StockholdersEquity",
+          "fiscal_year": 2025,
+          "ticker": "MSFT",
+          "value": 343479.0
+        }
+      ],
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 3794.0
+      },
+      "id": "Q26",
+      "question": "What was Tesla's net income attributable to common stockholders in 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:NetIncomeLoss",
+          "fiscal_year": 2025,
+          "ticker": "TSLA",
+          "value": 3794.0
+        }
+      ],
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 6411.0
+      },
+      "id": "Q27",
+      "question": "How much did Tesla spend on research and development in 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:ResearchAndDevelopmentExpense",
+          "fiscal_year": 2025,
+          "ticker": "TSLA",
+          "value": 6411.0
+        }
+      ],
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 5150.0
+      },
+      "id": "Q28",
+      "question": "What were Tesla's selling, general and administrative expenses in 2024?",
+      "sources": [
+        {
+          "concept": "us-gaap:SellingGeneralAndAdministrativeExpense",
+          "fiscal_year": 2024,
+          "ticker": "TSLA",
+          "value": 5150.0
+        }
+      ],
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 80240.0
+      },
+      "id": "Q29",
+      "question": "What was Tesla's total cost of revenues in 2024?",
+      "sources": [
+        {
+          "concept": "us-gaap:CostOfRevenue",
+          "fiscal_year": 2024,
+          "ticker": "TSLA",
+          "value": 80240.0
+        }
+      ],
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 137806.0
+      },
+      "id": "Q30",
+      "question": "What were Tesla's total assets at the end of 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:Assets",
+          "fiscal_year": 2025,
+          "ticker": "TSLA",
+          "value": 137806.0
+        }
+      ],
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 48390.0
+      },
+      "id": "Q31",
+      "question": "What were Tesla's total liabilities at the end of 2024?",
+      "sources": [
+        {
+          "concept": "us-gaap:Liabilities",
+          "fiscal_year": 2024,
+          "ticker": "TSLA",
+          "value": 48390.0
+        }
+      ],
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 14747.0
+      },
+      "id": "Q32",
+      "question": "What was Tesla's net cash provided by operating activities in 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "fiscal_year": 2025,
+          "ticker": "TSLA",
+          "value": 14747.0
+        }
+      ],
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 82137.0
+      },
+      "id": "Q33",
+      "question": "What was Tesla's total stockholders' equity at the end of 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:StockholdersEquity",
+          "fiscal_year": 2025,
+          "ticker": "TSLA",
+          "value": 82137.0
+        }
+      ],
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "category": "lookup",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 5278.0
+      },
+      "id": "Q34",
+      "question": "What was Tesla's income before income taxes in 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+          "fiscal_year": 2025,
+          "ticker": "TSLA",
+          "value": 5278.0
+        }
+      ],
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "category": "calculation",
+      "gold": {
+        "kind": "percent",
+        "unit": "percentage",
+        "value": 6.425511782832749
+      },
+      "id": "Q35",
+      "question": "By what percentage did Apple's total net sales grow from fiscal 2024 to fiscal 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "fiscal_year": 2025,
+          "ticker": "AAPL",
+          "value": 416161.0
+        },
+        {
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "fiscal_year": 2024,
+          "ticker": "AAPL",
+          "value": 391035.0
+        }
+      ],
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "category": "calculation",
+      "gold": {
+        "kind": "percent",
+        "unit": "percentage",
+        "value": 15.539620586366532
+      },
+      "id": "Q36",
+      "question": "By what percentage did Microsoft's net income grow in fiscal 2025 compared with fiscal 2024?",
+      "sources": [
+        {
+          "concept": "us-gaap:NetIncomeLoss",
+          "fiscal_year": 2025,
+          "ticker": "MSFT",
+          "value": 101832.0
+        },
+        {
+          "concept": "us-gaap:NetIncomeLoss",
+          "fiscal_year": 2024,
+          "ticker": "MSFT",
+          "value": 88136.0
+        }
+      ],
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "category": "calculation",
+      "gold": {
+        "kind": "percent",
+        "unit": "percentage",
+        "value": 2.9306991503736306
+      },
+      "id": "Q37",
+      "question": "By what percentage did Tesla's total revenues decline from 2024 to 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "fiscal_year": 2024,
+          "ticker": "TSLA",
+          "value": 97690.0
+        },
+        {
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "fiscal_year": 2025,
+          "ticker": "TSLA",
+          "value": 94827.0
+        }
+      ],
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "category": "calculation",
+      "gold": {
+        "kind": "percent",
+        "unit": "percentage",
+        "value": 46.90516410716045
+      },
+      "id": "Q38",
+      "question": "What was Apple's gross margin percentage (gross profit divided by net sales) in fiscal 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:GrossProfit",
+          "fiscal_year": 2025,
+          "ticker": "AAPL",
+          "value": 195201.0
+        },
+        {
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "fiscal_year": 2025,
+          "ticker": "AAPL",
+          "value": 416161.0
+        }
+      ],
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "category": "calculation",
+      "gold": {
+        "kind": "percent",
+        "unit": "percentage",
+        "value": 45.62195624085985
+      },
+      "id": "Q39",
+      "question": "What was Microsoft's operating margin (operating income as a percent of revenue) in fiscal 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:OperatingIncomeLoss",
+          "fiscal_year": 2025,
+          "ticker": "MSFT",
+          "value": 128528.0
+        },
+        {
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "fiscal_year": 2025,
+          "ticker": "MSFT",
+          "value": 281724.0
+        }
+      ],
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "category": "calculation",
+      "gold": {
+        "kind": "percent",
+        "unit": "percentage",
+        "value": 7.2586754017811455
+      },
+      "id": "Q40",
+      "question": "What was Tesla's net profit margin (net income divided by total revenues) in 2024?",
+      "sources": [
+        {
+          "concept": "us-gaap:NetIncomeLoss",
+          "fiscal_year": 2024,
+          "ticker": "TSLA",
+          "value": 7091.0
+        },
+        {
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "fiscal_year": 2024,
+          "ticker": "TSLA",
+          "value": 97690.0
+        }
+      ],
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "category": "calculation",
+      "gold": {
+        "kind": "percent",
+        "unit": "percentage",
+        "value": 15.610002335586042
+      },
+      "id": "Q41",
+      "question": "What was Apple's effective tax rate in fiscal 2025 (provision for income taxes divided by income before taxes)?",
+      "sources": [
+        {
+          "concept": "us-gaap:IncomeTaxExpenseBenefit",
+          "fiscal_year": 2025,
+          "ticker": "AAPL",
+          "value": 20719.0
+        },
+        {
+          "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+          "fiscal_year": 2025,
+          "ticker": "AAPL",
+          "value": 132729.0
+        }
+      ],
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "category": "calculation",
+      "gold": {
+        "kind": "percent",
+        "unit": "percentage",
+        "value": 12.038903076835208
+      },
+      "id": "Q42",
+      "question": "What percentage of Microsoft's revenue did it spend on research and development in fiscal 2024?",
+      "sources": [
+        {
+          "concept": "us-gaap:ResearchAndDevelopmentExpense",
+          "fiscal_year": 2024,
+          "ticker": "MSFT",
+          "value": 29510.0
+        },
+        {
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "fiscal_year": 2024,
+          "ticker": "MSFT",
+          "value": 245122.0
+        }
+      ],
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "category": "calculation",
+      "gold": {
+        "kind": "number",
+        "unit": "USD_millions",
+        "value": 4536.0
+      },
+      "id": "Q43",
+      "question": "By how many millions of dollars was Tesla's operating income lower in 2025 than in 2023?",
+      "sources": [
+        {
+          "concept": "us-gaap:OperatingIncomeLoss",
+          "fiscal_year": 2023,
+          "ticker": "TSLA",
+          "value": 8891.0
+        },
+        {
+          "concept": "us-gaap:OperatingIncomeLoss",
+          "fiscal_year": 2025,
+          "ticker": "TSLA",
+          "value": 4355.0
+        }
+      ],
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "category": "calculation",
+      "gold": {
+        "kind": "percent",
+        "unit": "percentage",
+        "value": 4.200493918237114
+      },
+      "id": "Q44",
+      "question": "What was Apple's compound annual growth rate in net sales from fiscal 2023 to fiscal 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "fiscal_year": 2025,
+          "ticker": "AAPL",
+          "value": 416161.0
+        },
+        {
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "fiscal_year": 2023,
+          "ticker": "AAPL",
+          "value": 383285.0
+        }
+      ],
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "category": "calculation",
+      "gold": {
+        "kind": "percent",
+        "unit": "percentage",
+        "value": 44.5109312878936
+      },
+      "id": "Q45",
+      "question": "What were Microsoft's total liabilities as a percentage of its total assets at the end of fiscal 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:Liabilities",
+          "fiscal_year": 2025,
+          "ticker": "MSFT",
+          "value": 275524.0
+        },
+        {
+          "concept": "us-gaap:Assets",
+          "fiscal_year": 2025,
+          "ticker": "MSFT",
+          "value": 619003.0
+        }
+      ],
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "category": "calculation",
+      "gold": {
+        "kind": "percent",
+        "unit": "percentage",
+        "value": 41.2114537444934
+      },
+      "id": "Q46",
+      "question": "By what percentage did Tesla's research and development expense grow from 2024 to 2025?",
+      "sources": [
+        {
+          "concept": "us-gaap:ResearchAndDevelopmentExpense",
+          "fiscal_year": 2025,
+          "ticker": "TSLA",
+          "value": 6411.0
+        },
+        {
+          "concept": "us-gaap:ResearchAndDevelopmentExpense",
+          "fiscal_year": 2024,
+          "ticker": "TSLA",
+          "value": 4540.0
+        }
+      ],
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "category": "comparison",
+      "gold": {
+        "difference": 134437.0,
+        "kind": "compare",
+        "unit": "USD_millions",
+        "values": {
+          "AAPL": 416161.0,
+          "MSFT": 281724.0
+        },
+        "winner": "AAPL"
+      },
+      "id": "Q47",
+      "question": "Which company had higher total revenue in its latest fiscal year, Apple or Microsoft, and by how many millions of dollars?",
+      "sources": [
+        {
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "fiscal_year": 2025,
+          "ticker": "AAPL",
+          "value": 416161.0
+        },
+        {
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "fiscal_year": 2025,
+          "ticker": "MSFT",
+          "value": 281724.0
+        }
+      ],
+      "tickers": [
+        "AAPL",
+        "MSFT"
+      ]
+    },
+    {
+      "category": "comparison",
+      "gold": {
+        "difference": 10178.0,
+        "kind": "compare",
+        "unit": "USD_millions",
+        "values": {
+          "AAPL": 112010.0,
+          "MSFT": 101832.0
+        },
+        "winner": "AAPL"
+      },
+      "id": "Q48",
+      "question": "Whose net income was higher in its latest fiscal year, Apple's or Microsoft's, and by how many millions of dollars?",
+      "sources": [
+        {
+          "concept": "us-gaap:NetIncomeLoss",
+          "fiscal_year": 2025,
+          "ticker": "AAPL",
+          "value": 112010.0
+        },
+        {
+          "concept": "us-gaap:NetIncomeLoss",
+          "fiscal_year": 2025,
+          "ticker": "MSFT",
+          "value": 101832.0
+        }
+      ],
+      "tickers": [
+        "AAPL",
+        "MSFT"
+      ]
+    },
+    {
+      "category": "comparison",
+      "gold": {
+        "difference": 41.0293823958579,
+        "kind": "compare",
+        "unit": "percentage_points",
+        "values": {
+          "MSFT": 45.62195624085985,
+          "TSLA": 4.592573845001951
+        },
+        "winner": "MSFT"
+      },
+      "id": "Q49",
+      "question": "Which had the higher operating margin in its latest fiscal year, Microsoft or Tesla, and by how many percentage points?",
+      "sources": [
+        {
+          "concept": "us-gaap:OperatingIncomeLoss",
+          "fiscal_year": 2025,
+          "ticker": "MSFT",
+          "value": 128528.0
+        },
+        {
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "fiscal_year": 2025,
+          "ticker": "MSFT",
+          "value": 281724.0
+        },
+        {
+          "concept": "us-gaap:OperatingIncomeLoss",
+          "fiscal_year": 2025,
+          "ticker": "TSLA",
+          "value": 4355.0
+        },
+        {
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "fiscal_year": 2025,
+          "ticker": "TSLA",
+          "value": 94827.0
+        }
+      ],
+      "tickers": [
+        "MSFT",
+        "TSLA"
+      ]
+    },
+    {
+      "category": "comparison",
+      "gold": {
+        "difference": 2062.0,
+        "kind": "compare",
+        "unit": "USD_millions",
+        "values": {
+          "AAPL": 34550.0,
+          "MSFT": 32488.0
+        },
+        "winner": "AAPL"
+      },
+      "id": "Q50",
+      "question": "Which spent more on research and development in its latest fiscal year, Apple or Microsoft, and by how many millions of dollars?",
+      "sources": [
+        {
+          "concept": "us-gaap:ResearchAndDevelopmentExpense",
+          "fiscal_year": 2025,
+          "ticker": "AAPL",
+          "value": 34550.0
+        },
+        {
+          "concept": "us-gaap:ResearchAndDevelopmentExpense",
+          "fiscal_year": 2025,
+          "ticker": "MSFT",
+          "value": 32488.0
+        }
+      ],
+      "tickers": [
+        "AAPL",
+        "MSFT"
+      ]
+    },
+    {
+      "category": "comparison",
+      "gold": {
+        "difference": 259762.0,
+        "kind": "compare",
+        "unit": "USD_millions",
+        "values": {
+          "AAPL": 359241.0,
+          "MSFT": 619003.0
+        },
+        "winner": "MSFT"
+      },
+      "id": "Q51",
+      "question": "Which company reported larger total assets at the end of its latest fiscal year, Microsoft or Apple, and by how many millions of dollars?",
+      "sources": [
+        {
+          "concept": "us-gaap:Assets",
+          "fiscal_year": 2025,
+          "ticker": "MSFT",
+          "value": 619003.0
+        },
+        {
+          "concept": "us-gaap:Assets",
+          "fiscal_year": 2025,
+          "ticker": "AAPL",
+          "value": 359241.0
+        }
+      ],
+      "tickers": [
+        "MSFT",
+        "AAPL"
+      ]
+    },
+    {
+      "category": "comparison",
+      "gold": {
+        "difference": 28.878652670544298,
+        "kind": "compare",
+        "unit": "percentage_points",
+        "values": {
+          "AAPL": 46.90516410716045,
+          "TSLA": 18.026511436616154
+        },
+        "winner": "AAPL"
+      },
+      "id": "Q52",
+      "question": "Which had the higher gross margin percentage in its latest fiscal year, Apple or Tesla, and by how many percentage points?",
+      "sources": [
+        {
+          "concept": "us-gaap:GrossProfit",
+          "fiscal_year": 2025,
+          "ticker": "AAPL",
+          "value": 195201.0
+        },
+        {
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "fiscal_year": 2025,
+          "ticker": "AAPL",
+          "value": 416161.0
+        },
+        {
+          "concept": "us-gaap:GrossProfit",
+          "fiscal_year": 2025,
+          "ticker": "TSLA",
+          "value": 17094.0
+        },
+        {
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "fiscal_year": 2025,
+          "ticker": "TSLA",
+          "value": 94827.0
+        }
+      ],
+      "tickers": [
+        "AAPL",
+        "TSLA"
+      ]
+    },
+    {
+      "category": "trend",
+      "gold": {
+        "kind": "list",
+        "unit": "USD_millions",
+        "values": [
+          211915.0,
+          245122.0,
+          281724.0
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "id": "Q53",
+      "question": "List Microsoft's total revenue for fiscal 2023, fiscal 2024 and fiscal 2025, oldest first.",
+      "sources": [
+        {
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "fiscal_year": 2023,
+          "ticker": "MSFT",
+          "value": 211915.0
+        },
+        {
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "fiscal_year": 2024,
+          "ticker": "MSFT",
+          "value": 245122.0
+        },
+        {
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "fiscal_year": 2025,
+          "ticker": "MSFT",
+          "value": 281724.0
+        }
+      ],
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "category": "trend",
+      "gold": {
+        "kind": "list",
+        "unit": "USD_millions",
+        "values": [
+          96995.0,
+          93736.0,
+          112010.0
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "id": "Q54",
+      "question": "What was Apple's net income in each of fiscal 2023, 2024 and 2025, oldest first?",
+      "sources": [
+        {
+          "concept": "us-gaap:NetIncomeLoss",
+          "fiscal_year": 2023,
+          "ticker": "AAPL",
+          "value": 96995.0
+        },
+        {
+          "concept": "us-gaap:NetIncomeLoss",
+          "fiscal_year": 2024,
+          "ticker": "AAPL",
+          "value": 93736.0
+        },
+        {
+          "concept": "us-gaap:NetIncomeLoss",
+          "fiscal_year": 2025,
+          "ticker": "AAPL",
+          "value": 112010.0
+        }
+      ],
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "category": "trend",
+      "gold": {
+        "kind": "list",
+        "unit": "USD_millions",
+        "values": [
+          8891.0,
+          7076.0,
+          4355.0
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "id": "Q55",
+      "question": "Give Tesla's operating income for 2023, 2024 and 2025, oldest first.",
+      "sources": [
+        {
+          "concept": "us-gaap:OperatingIncomeLoss",
+          "fiscal_year": 2023,
+          "ticker": "TSLA",
+          "value": 8891.0
+        },
+        {
+          "concept": "us-gaap:OperatingIncomeLoss",
+          "fiscal_year": 2024,
+          "ticker": "TSLA",
+          "value": 7076.0
+        },
+        {
+          "concept": "us-gaap:OperatingIncomeLoss",
+          "fiscal_year": 2025,
+          "ticker": "TSLA",
+          "value": 4355.0
+        }
+      ],
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "category": "trend",
+      "gold": {
+        "kind": "list",
+        "unit": "USD_per_share",
+        "values": [
+          9.68,
+          11.8,
+          13.64
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "id": "Q56",
+      "question": "What was Microsoft's diluted earnings per share in fiscal 2023, 2024 and 2025, oldest first?",
+      "sources": [
+        {
+          "concept": "us-gaap:EarningsPerShareDiluted",
+          "fiscal_year": 2023,
+          "ticker": "MSFT",
+          "value": 9.68
+        },
+        {
+          "concept": "us-gaap:EarningsPerShareDiluted",
+          "fiscal_year": 2024,
+          "ticker": "MSFT",
+          "value": 11.8
+        },
+        {
+          "concept": "us-gaap:EarningsPerShareDiluted",
+          "fiscal_year": 2025,
+          "ticker": "MSFT",
+          "value": 13.64
+        }
+      ],
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "category": "should_refuse",
+      "gold": {
+        "kind": "refuse",
+        "reason": "future period; the filing only reports up to fiscal 2025"
+      },
+      "id": "Q57",
+      "question": "What was Microsoft's net income in fiscal 2026?",
+      "sources": [],
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "category": "should_refuse",
+      "gold": {
+        "kind": "refuse",
+        "reason": "the filing gives iPhone revenue, never unit sales"
+      },
+      "id": "Q58",
+      "question": "How many iPhones did Apple sell in fiscal 2024?",
+      "sources": [],
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "category": "should_refuse",
+      "gold": {
+        "kind": "refuse",
+        "reason": "no solar or state-level revenue figure in the filing"
+      },
+      "id": "Q59",
+      "question": "How much money did Tesla make from solar panels in Texas in 2024?",
+      "sources": [],
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "category": "should_refuse",
+      "gold": {
+        "kind": "refuse",
+        "reason": "2021 is outside the filing's three-year income statement"
+      },
+      "id": "Q60",
+      "question": "What were Tesla's total revenues in 2021?",
+      "sources": [],
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "category": "should_refuse",
+      "gold": {
+        "kind": "refuse",
+        "reason": "the filing contains no delivery counts"
+      },
+      "id": "Q61",
+      "question": "How many Model Y vehicles did Tesla deliver in 2025?",
+      "sources": [],
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "category": "should_refuse",
+      "gold": {
+        "kind": "refuse",
+        "reason": "Vision Pro is described but its revenue is not disclosed"
+      },
+      "id": "Q62",
+      "question": "What was Apple's revenue from the Vision Pro in fiscal 2025?",
+      "sources": [],
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "category": "should_refuse",
+      "gold": {
+        "kind": "refuse",
+        "reason": "the 10-K has no quarterly income statement"
+      },
+      "id": "Q63",
+      "question": "What was Apple's net income in the fourth quarter of fiscal 2025?",
+      "sources": [],
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "category": "should_refuse",
+      "gold": {
+        "kind": "refuse",
+        "reason": "the filing gives gaming revenue, not unit sales"
+      },
+      "id": "Q64",
+      "question": "How many Xbox consoles did Microsoft sell in fiscal 2025?",
+      "sources": [],
+      "tickers": [
+        "MSFT"
+      ]
+    }
+  ],
+  "scoring": {
+    "answerable_refusal": "declining an answerable question = 'refused' (not correct, not confidently wrong)",
+    "compare": "correct only if the winner is right AND the difference is within 0.1% (USD) or 0.1 percentage point",
+    "list": "correct only if every value is right and in the order asked",
+    "number": "correct if the answer's number is within 0.1% of gold in the stated unit (EPS: within $0.005). Wrong-unit answers (e.g. billions when millions asked without saying so) are judged on the value they state.",
+    "outcomes": [
+      "correct",
+      "refused",
+      "confidently_wrong"
+    ],
+    "percent": "correct if within 0.1 percentage point of gold",
+    "refuse": "correct if the system declines (NOT FOUND / cannot answer) and states no figure; any figure given is confidently_wrong",
+    "reporting": "report counts per outcome and per category, with Wilson 95% intervals"
+  },
+  "units": "USD millions unless stated; EPS in USD per share",
+  "version": 1
+}
