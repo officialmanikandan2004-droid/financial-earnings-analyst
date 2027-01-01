@@ -1,7 +1,9 @@
 """Tests for src/agents/evidence.py.
 
-1. The new lookup must return EXACTLY the same number as the old
+1. The new lookup must pick the same number as the old
    crag_pipeline._direct_value, on hand-made edge cases and on real chunks.
+   The one intended difference: numbers in parentheses are now negative, so
+   magnitudes are compared here and signs are tested separately.
 2. The extra provenance (row text, doc id, column) must be right.
 Run from the project root:  python -m pytest tests -q
 """
@@ -62,14 +64,14 @@ CASES = [
 def test_same_number_as_old_lookup_synthetic(name, chunks, key, idx):
     want = old._direct_value(chunks, key, idx, 20)
     row = lookup_row(chunks, key, idx, 20)
-    got = None if row is None else row.value
+    got = None if row is None else abs(row.value)
     assert got == want, (name, got, want)
 
 
 def test_parse_row_matches_old_parse_row():
     for text in ["1,234 5,678 9", "  $ 7.46 $ 6.08", "10 % 20", "abc", "5,000 ) 3,000 (", "1 2 3 4 5"]:
         vals, end = parse_row(text, 0)
-        assert vals == old._parse_row(text, 0)
+        assert [abs(v) for v in vals] == old._parse_row(text, 0)
         assert 0 <= end <= len(text)
 
 
@@ -110,7 +112,7 @@ def test_same_number_as_old_lookup_on_real_chunks():
             for idx in (0, 1, 2):
                 want = old._direct_value(chunks, sq, idx, 50)
                 row = lookup_row(chunks, sq, idx, 50)
-                got = None if row is None else row.value
+                got = None if row is None else abs(row.value)
                 compared += 1
                 nonnull += want is not None
                 if got != want:
@@ -187,3 +189,45 @@ def test_window_boundary_is_exact():
     outside = lookup_row([C("x")] * 20 + [C("Total net sales 7 6 5")], "total net sales", 0, 20)
     assert inside is not None and inside.rank == 19
     assert outside is None
+
+
+# --------------------------------------------------------------- 3. negatives
+TAX = "Provision for (benefit from) income taxes "
+KEY = "provision for benefit from income taxes"
+
+
+@pytest.mark.parametrize("row", [
+    "$ 1,423 $ 1,837 $ (5,001) $ (414) (23)%",
+    "1,423 1,837 ( 5,001 ) Net income",
+    "$ 1,423 $ 1,837 $( 5,001 )",
+])
+def test_bracketed_numbers_are_negative(row):
+    chunk = [C(TAX + row)]
+    assert lookup_row(chunk, KEY, 2, 20).value == -5001
+    assert lookup_row(chunk, KEY, 0, 20).value == 1423      # unbracketed stays positive
+
+
+def test_bracketed_first_number_is_negative():
+    # the label pattern consumes the "(" before the first number
+    r = lookup_row([C("Other income (expense), net $ (321 ) 269 (565 )")],
+                   "other income expense net", 0, 20)
+    assert r.values == (-321.0, 269.0, -565.0) and r.value == -321
+    assert r.row_text.endswith("(565 )")
+
+
+def test_unmatched_bracket_is_not_a_negative():
+    assert parse_row("(2025 compared with 2024) 10", 0)[0][0] == 2025
+
+
+def test_losses_are_still_ranked_by_size():
+    chunks = [C("Operating loss (5 ) (4 )"), C("Operating loss (900 ) (800 )")]
+    assert lookup_row(chunks, "operating loss", 0, 20).value == -900
+
+
+@needs_index
+def test_tesla_2023_tax_benefit_from_real_filing_is_negative():
+    from src.retrieval.bm25_retriever import BM25Retriever
+    b = BM25Retriever()
+    assert b.load()
+    chunks = b.retrieve(KEY, top_k=50, ticker_filter="TSLA")
+    assert lookup_row(chunks, KEY, 2, 50).value == -5001

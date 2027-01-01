@@ -45,6 +45,7 @@ def key_candidates(sq: str) -> List[str]:
 
 def parse_row(text: str, start: int) -> Tuple[List[float], int]:
     """Read up to 4 numbers after ``start``; stop at a % token.
+    A number written in parentheses, e.g. "(5,001)", is returned negative.
     Returns (values, index just after the last accepted number)."""
     vals: List[float] = []
     i = start
@@ -55,12 +56,24 @@ def parse_row(text: str, start: int) -> Tuple[List[float], int]:
             break
         raw = m.group(1).rstrip(".,")
         try:
-            vals.append(float(raw.replace(",", "")))
+            number = float(raw.replace(",", ""))
         except ValueError:
             break
+        vals.append(-number if _in_parentheses(text, m.start(1), m.end(1)) else number)
         i = m.end()
         end = i
     return vals, end
+
+
+def _in_parentheses(text: str, first: int, last: int) -> bool:
+    """True if text[first:last] is wrapped as "( 5,001 )".  Looks backwards from
+    the number because the label pattern may already have consumed the "("."""
+    i = first - 1
+    while i >= 0 and text[i] in " \t\r\n$|":
+        i -= 1
+    if i < 0 or text[i] != "(":
+        return False
+    return text[last:].lstrip(" \t").startswith(")")
 
 
 # ----------------------------------------------------------------- records
@@ -96,7 +109,8 @@ class FetchResult:
 
 
 def lookup_row(chunks: Sequence[dict], sq: str, idx: int, n: int = 20) -> Optional[Row]:
-    """Same selection rule as crag_pipeline._direct_value:
+    """Same selection rule as crag_pipeline._direct_value (which ignores signs,
+    so rows are ranked by magnitude; the returned values keep their sign):
     among rows whose label matches and that have more than ``idx`` numbers,
     the largest first number wins (consolidated total before segments); ties go
     to the better-ranked chunk, then to the smaller selected value."""
@@ -119,14 +133,18 @@ def _lookup_key(chunks, key: str, idx: int, n: int) -> Optional[Row]:
         for m in pat.finditer(text):
             vals, end = parse_row(text, m.end())
             if len(vals) >= 2 and len(vals) > idx:
-                cands.append(((-vals[0], rank, vals[idx]), m.start(), vals, end, c, rank))
+                order = (-abs(vals[0]), rank, abs(vals[idx]))
+                cands.append((order, m.start(), vals, end, c, rank))
     if not cands:
         return None
     cands.sort(key=lambda t: t[0])
     _, start, vals, end, c, rank = cands[0]
     text = c.get("text", "")
+    row_text = re.sub(r"\s+", " ", text[start:end]).strip()
+    if row_text.count("(") > row_text.count(")"):
+        row_text += ")"                     # keep the closing bracket in the quote
     return Row(label=key, values=tuple(vals), column=idx, value=vals[idx],
-               row_text=re.sub(r"\s+", " ", text[start:end]).strip(),
+               row_text=row_text,
                doc_id=c.get("doc_id"), rank=rank,
                section=(c.get("metadata") or {}).get("type", ""))
 
