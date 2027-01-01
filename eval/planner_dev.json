@@ -1,0 +1,843 @@
+{
+ "purpose": "DEVELOPMENT set for the planner. May be tuned on. Not the final test set.",
+ "questions": [
+  {
+   "question": "Apple's revenue for FY2024?",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "AAPL",
+     "revenue",
+     2024
+    ]
+   ]
+  },
+  {
+   "question": "msft net income 2023",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "MSFT",
+     "net_income",
+     2023
+    ]
+   ]
+  },
+  {
+   "question": "How much were Tesla's total revenues in fiscal year 2023?",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "TSLA",
+     "revenue",
+     2023
+    ]
+   ]
+  },
+  {
+   "question": "What did Apple report as cost of sales for 2025?",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "AAPL",
+     "cost_of_revenue",
+     2025
+    ]
+   ]
+  },
+  {
+   "question": "Microsoft gross margin FY25",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "MSFT",
+     "gross_profit",
+     2025
+    ]
+   ]
+  },
+  {
+   "question": "Tesla's R&D expense in 2023",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "TSLA",
+     "rd_expense",
+     2023
+    ]
+   ]
+  },
+  {
+   "question": "What was AAPL's diluted EPS in 2023?",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "AAPL",
+     "eps_diluted",
+     2023
+    ]
+   ]
+  },
+  {
+   "question": "basic eps of Microsoft for fiscal 2024",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "MSFT",
+     "eps_basic",
+     2024
+    ]
+   ]
+  },
+  {
+   "question": "What were Apple's SG&A expenses in FY2023?",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "AAPL",
+     "sga_expense",
+     2023
+    ]
+   ]
+  },
+  {
+   "question": "Microsoft sales and marketing spend 2025",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "MSFT",
+     "sales_marketing_expense",
+     2025
+    ]
+   ]
+  },
+  {
+   "question": "Microsoft G&A for fiscal 2025",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "MSFT",
+     "ga_expense",
+     2025
+    ]
+   ]
+  },
+  {
+   "question": "Apple income before taxes 2024",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "AAPL",
+     "pretax_income",
+     2024
+    ]
+   ]
+  },
+  {
+   "question": "Tesla provision for income taxes 2024",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "TSLA",
+     "income_tax",
+     2024
+    ]
+   ]
+  },
+  {
+   "question": "What were total assets for Apple at fiscal 2024 year end?",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "AAPL",
+     "total_assets",
+     2024
+    ]
+   ]
+  },
+  {
+   "question": "Tell me Microsoft's total liabilities in 2024.",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "MSFT",
+     "total_liabilities",
+     2024
+    ]
+   ]
+  },
+  {
+   "question": "Shareholders' equity of Tesla, 2024?",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "TSLA",
+     "stockholders_equity",
+     2024
+    ]
+   ]
+  },
+  {
+   "question": "MSFT cash and cash equivalents 2024",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "MSFT",
+     "cash",
+     2024
+    ]
+   ]
+  },
+  {
+   "question": "Operating cash flow for Tesla in 2023",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "TSLA",
+     "operating_cash_flow",
+     2023
+    ]
+   ]
+  },
+  {
+   "question": "What was Apple's operating profit in 2025?",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "AAPL",
+     "operating_income",
+     2025
+    ]
+   ]
+  },
+  {
+   "question": "How much did Apple make from iPhone sales in fiscal 2025?",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "AAPL",
+     "iphone_revenue",
+     2025
+    ]
+   ]
+  },
+  {
+   "question": "Apple Services revenue 2023",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "AAPL",
+     "services_revenue",
+     2023
+    ]
+   ]
+  },
+  {
+   "question": "What were Tesla's automotive sales in 2024?",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "TSLA",
+     "automotive_sales",
+     2024
+    ]
+   ]
+  },
+  {
+   "question": "Apple's Mac net sales in 2023",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "AAPL",
+     "mac_revenue",
+     2023
+    ]
+   ]
+  },
+  {
+   "question": "What was Microsoft's latest annual revenue?",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "MSFT",
+     "revenue",
+     2025
+    ]
+   ]
+  },
+  {
+   "question": "What is Tesla's most recent net income?",
+   "intent": "lookup",
+   "op": null,
+   "fetch": [
+    [
+     "TSLA",
+     "net_income",
+     2025
+    ]
+   ]
+  },
+  {
+   "question": "How fast did Microsoft revenue grow in FY2024 versus FY2023?",
+   "intent": "calculation",
+   "op": "growth",
+   "fetch": [
+    [
+     "MSFT",
+     "revenue",
+     2023
+    ],
+    [
+     "MSFT",
+     "revenue",
+     2024
+    ]
+   ]
+  },
+  {
+   "question": "Percentage change in Apple net income from 2023 to 2024?",
+   "intent": "calculation",
+   "op": "growth",
+   "fetch": [
+    [
+     "AAPL",
+     "net_income",
+     2023
+    ],
+    [
+     "AAPL",
+     "net_income",
+     2024
+    ]
+   ]
+  },
+  {
+   "question": "What was Tesla's revenue growth in 2024?",
+   "intent": "calculation",
+   "op": "growth",
+   "fetch": [
+    [
+     "TSLA",
+     "revenue",
+     2023
+    ],
+    [
+     "TSLA",
+     "revenue",
+     2024
+    ]
+   ]
+  },
+  {
+   "question": "By what percent did Apple's R&D rise between fiscal 2023 and 2025?",
+   "intent": "calculation",
+   "op": "growth",
+   "fetch": [
+    [
+     "AAPL",
+     "rd_expense",
+     2023
+    ],
+    [
+     "AAPL",
+     "rd_expense",
+     2025
+    ]
+   ]
+  },
+  {
+   "question": "CAGR of Microsoft operating income from 2023 to 2025",
+   "intent": "calculation",
+   "op": "cagr",
+   "fetch": [
+    [
+     "MSFT",
+     "operating_income",
+     2023
+    ],
+    [
+     "MSFT",
+     "operating_income",
+     2025
+    ]
+   ]
+  },
+  {
+   "question": "How many dollars more revenue did Microsoft earn in 2025 than in 2024?",
+   "intent": "calculation",
+   "op": "difference",
+   "fetch": [
+    [
+     "MSFT",
+     "revenue",
+     2025
+    ],
+    [
+     "MSFT",
+     "revenue",
+     2024
+    ]
+   ]
+  },
+  {
+   "question": "By how much did Tesla's net income fall from 2023 to 2025, in millions?",
+   "intent": "calculation",
+   "op": "difference",
+   "fetch": [
+    [
+     "TSLA",
+     "net_income",
+     2023
+    ],
+    [
+     "TSLA",
+     "net_income",
+     2025
+    ]
+   ]
+  },
+  {
+   "question": "Apple's operating margin in 2024?",
+   "intent": "calculation",
+   "op": "ratio",
+   "fetch": [
+    [
+     "AAPL",
+     "operating_income",
+     2024
+    ],
+    [
+     "AAPL",
+     "revenue",
+     2024
+    ]
+   ]
+  },
+  {
+   "question": "Tesla gross margin percentage for 2025",
+   "intent": "calculation",
+   "op": "ratio",
+   "fetch": [
+    [
+     "TSLA",
+     "gross_profit",
+     2025
+    ],
+    [
+     "TSLA",
+     "revenue",
+     2025
+    ]
+   ]
+  },
+  {
+   "question": "Microsoft net margin FY2023",
+   "intent": "calculation",
+   "op": "ratio",
+   "fetch": [
+    [
+     "MSFT",
+     "net_income",
+     2023
+    ],
+    [
+     "MSFT",
+     "revenue",
+     2023
+    ]
+   ]
+  },
+  {
+   "question": "What was Microsoft's effective tax rate in 2024?",
+   "intent": "calculation",
+   "op": "ratio",
+   "fetch": [
+    [
+     "MSFT",
+     "income_tax",
+     2024
+    ],
+    [
+     "MSFT",
+     "pretax_income",
+     2024
+    ]
+   ]
+  },
+  {
+   "question": "R&D as a percentage of revenue for Apple in 2024",
+   "intent": "calculation",
+   "op": "ratio",
+   "fetch": [
+    [
+     "AAPL",
+     "rd_expense",
+     2024
+    ],
+    [
+     "AAPL",
+     "revenue",
+     2024
+    ]
+   ]
+  },
+  {
+   "question": "What percent of Tesla's assets were liabilities in 2025?",
+   "intent": "calculation",
+   "op": "ratio",
+   "fetch": [
+    [
+     "TSLA",
+     "total_liabilities",
+     2025
+    ],
+    [
+     "TSLA",
+     "total_assets",
+     2025
+    ]
+   ]
+  },
+  {
+   "question": "What share of Apple's 2025 net sales came from iPhone?",
+   "intent": "calculation",
+   "op": "ratio",
+   "fetch": [
+    [
+     "AAPL",
+     "iphone_revenue",
+     2025
+    ],
+    [
+     "AAPL",
+     "revenue",
+     2025
+    ]
+   ]
+  },
+  {
+   "question": "Did Apple or Tesla earn more revenue in 2024?",
+   "intent": "comparison",
+   "op": null,
+   "fetch": [
+    [
+     "AAPL",
+     "revenue",
+     2024
+    ],
+    [
+     "TSLA",
+     "revenue",
+     2024
+    ]
+   ]
+  },
+  {
+   "question": "Compare Microsoft and Apple operating income for 2024.",
+   "intent": "comparison",
+   "op": null,
+   "fetch": [
+    [
+     "MSFT",
+     "operating_income",
+     2024
+    ],
+    [
+     "AAPL",
+     "operating_income",
+     2024
+    ]
+   ]
+  },
+  {
+   "question": "Who spent more on R&D in 2025, Tesla or Microsoft?",
+   "intent": "comparison",
+   "op": null,
+   "fetch": [
+    [
+     "TSLA",
+     "rd_expense",
+     2025
+    ],
+    [
+     "MSFT",
+     "rd_expense",
+     2025
+    ]
+   ]
+  },
+  {
+   "question": "Which is bigger, Apple's or Tesla's cash balance, in their latest year?",
+   "intent": "comparison",
+   "op": null,
+   "fetch": [
+    [
+     "AAPL",
+     "cash",
+     2025
+    ],
+    [
+     "TSLA",
+     "cash",
+     2025
+    ]
+   ]
+  },
+  {
+   "question": "Which company had a better net margin in 2025, Apple or Microsoft?",
+   "intent": "comparison",
+   "op": "ratio",
+   "fetch": [
+    [
+     "AAPL",
+     "net_income",
+     2025
+    ],
+    [
+     "AAPL",
+     "revenue",
+     2025
+    ],
+    [
+     "MSFT",
+     "net_income",
+     2025
+    ],
+    [
+     "MSFT",
+     "revenue",
+     2025
+    ]
+   ]
+  },
+  {
+   "question": "Compare the gross margin percentage of Microsoft and Tesla in 2024.",
+   "intent": "comparison",
+   "op": "ratio",
+   "fetch": [
+    [
+     "MSFT",
+     "gross_profit",
+     2024
+    ],
+    [
+     "MSFT",
+     "revenue",
+     2024
+    ],
+    [
+     "TSLA",
+     "gross_profit",
+     2024
+    ],
+    [
+     "TSLA",
+     "revenue",
+     2024
+    ]
+   ]
+  },
+  {
+   "question": "Show Apple revenue for the last three years.",
+   "intent": "trend",
+   "op": null,
+   "fetch": [
+    [
+     "AAPL",
+     "revenue",
+     2023
+    ],
+    [
+     "AAPL",
+     "revenue",
+     2024
+    ],
+    [
+     "AAPL",
+     "revenue",
+     2025
+    ]
+   ]
+  },
+  {
+   "question": "Tesla net income trend from 2023 to 2025",
+   "intent": "trend",
+   "op": null,
+   "fetch": [
+    [
+     "TSLA",
+     "net_income",
+     2023
+    ],
+    [
+     "TSLA",
+     "net_income",
+     2024
+    ],
+    [
+     "TSLA",
+     "net_income",
+     2025
+    ]
+   ]
+  },
+  {
+   "question": "How has Microsoft's R&D expense changed over three years?",
+   "intent": "trend",
+   "op": null,
+   "fetch": [
+    [
+     "MSFT",
+     "rd_expense",
+     2023
+    ],
+    [
+     "MSFT",
+     "rd_expense",
+     2024
+    ],
+    [
+     "MSFT",
+     "rd_expense",
+     2025
+    ]
+   ]
+  },
+  {
+   "question": "Apple diluted EPS for 2023, 2024 and 2025",
+   "intent": "trend",
+   "op": null,
+   "fetch": [
+    [
+     "AAPL",
+     "eps_diluted",
+     2023
+    ],
+    [
+     "AAPL",
+     "eps_diluted",
+     2024
+    ],
+    [
+     "AAPL",
+     "eps_diluted",
+     2025
+    ]
+   ]
+  },
+  {
+   "question": "What was Apple's revenue in 2019?",
+   "intent": "refuse",
+   "op": null,
+   "fetch": []
+  },
+  {
+   "question": "Microsoft net income for fiscal 2027",
+   "intent": "refuse",
+   "op": null,
+   "fetch": []
+  },
+  {
+   "question": "What was Tesla's revenue in Q3 2025?",
+   "intent": "refuse",
+   "op": null,
+   "fetch": []
+  },
+  {
+   "question": "Apple's quarterly net income",
+   "intent": "refuse",
+   "op": null,
+   "fetch": []
+  },
+  {
+   "question": "How many iPads did Apple sell in 2025?",
+   "intent": "refuse",
+   "op": null,
+   "fetch": []
+  },
+  {
+   "question": "How many cars did Tesla produce in 2024?",
+   "intent": "refuse",
+   "op": null,
+   "fetch": []
+  },
+  {
+   "question": "What was Microsoft's Netflix subscription revenue in 2025?",
+   "intent": "refuse",
+   "op": null,
+   "fetch": []
+  },
+  {
+   "question": "Apple's electric vehicle revenue 2024",
+   "intent": "refuse",
+   "op": null,
+   "fetch": []
+  },
+  {
+   "question": "What is Tesla's stock price?",
+   "intent": "refuse",
+   "op": null,
+   "fetch": []
+  },
+  {
+   "question": "How many employees does Microsoft have?",
+   "intent": "refuse",
+   "op": null,
+   "fetch": []
+  },
+  {
+   "question": "What was Amazon's revenue in 2024?",
+   "intent": "refuse",
+   "op": null,
+   "fetch": []
+  },
+  {
+   "question": "Will Apple's revenue grow next year?",
+   "intent": "refuse",
+   "op": null,
+   "fetch": []
+  },
+  {
+   "question": "What was Apple's advertising revenue in China in 2024?",
+   "intent": "refuse",
+   "op": null,
+   "fetch": []
+  },
+  {
+   "question": "What is the revenue?",
+   "intent": "refuse",
+   "op": null,
+   "fetch": []
+  },
+  {
+   "question": "Tell me about Tesla.",
+   "intent": "refuse",
+   "op": null,
+   "fetch": []
+  }
+ ]
+}
